@@ -1,3 +1,5 @@
+# Editing App Store Connect APIs
+
 ### Get App Information
 `curl -v -H 'Authorization: Bearer YOUR_TOKEN' "https://api.appstoreconnect.apple.com/v1/apps?filter[id]=YOUR_APP_ID"`
 
