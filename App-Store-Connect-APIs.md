@@ -36,6 +36,6 @@ Body:
 }
 ```
 
-### References:
+### References
 * WWDC Video: https://developer.apple.com/videos/play/wwdc2020/10004/
 * Apple Developer Documentation: https://developer.apple.com/documentation/appstoreconnectapi/modify_an_app
