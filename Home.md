@@ -38,6 +38,20 @@ Body:
 }
 ```
 
+### Get App Store Versions
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all_app_store_versions_for_an_app
+
+`GET https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID/appStoreVersions`
+
+### Get App Store Version Localizations for an App Store Version
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all_app_store_version_localizations_for_an_app_store_version
+
+`GET https://api.appstoreconnect.apple.com/v1/appStoreVersions/YOUR_APP_VERSION_ID_FROM_PREVIOUS_CALL/appStoreVersionLocalizations`
+
+
+
 ### References
 * WWDC Video: https://developer.apple.com/videos/play/wwdc2020/10004/
 * Apple Developer Documentation: https://developer.apple.com/documentation/appstoreconnectapi/modify_an_app
