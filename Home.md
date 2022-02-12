@@ -9,6 +9,9 @@ In this project I explore the APIs that are useful to automate some of the tasks
 `curl -v -H 'Authorization: Bearer YOUR_TOKEN' "https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID/prices?include=priceTier"`
 
 ### Change App Price
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/modify_an_app
+
 `PATCH https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID`
 
 `Authorization: Bearer YOUR_TOKEN`
@@ -54,6 +57,5 @@ Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all
 
 
 
-### References
+### Other references
 * WWDC Video: https://developer.apple.com/videos/play/wwdc2020/10004/
-* Apple Developer Documentation: https://developer.apple.com/documentation/appstoreconnectapi/modify_an_app
