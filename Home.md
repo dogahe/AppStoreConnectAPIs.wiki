@@ -36,7 +36,7 @@ Body:
         "type":"appPrices",
         "relationships": {
             "priceTier": {
-                "data":{ "type": "priceTiers", "id": "5"}
+                "data":{ "type": "appPriceTiers", "id": "5"}
             }
         }
     }]
