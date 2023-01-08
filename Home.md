@@ -59,8 +59,62 @@ Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all
 `GET https://api.appstoreconnect.apple.com/v1/appStoreVersions/YOUR_APP_VERSION_ID_FROM_PREVIOUS_CALL/appStoreVersionLocalizations`
 
 ### List All In-App Purchases For An App
-`https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID/inAppPurchasesV2`
-https://developer.apple.com/documentation/appstoreconnectapi/list_all_in-app_purchases_for_an_app
+`GET https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID/inAppPurchasesV2`
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all_in-app_purchases_for_an_app
+
+### List All Price Points for an In-App Purchase
+`GET https://api.appstoreconnect.apple.com/v2/inAppPurchases/YOUR_IN_APP_PURCHASE_ID/pricePoints`
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all_price_points_for_an_in-app_purchase
+
+### Add a Scheduled Price Change to an In-App Purchase
+`POST https://api.appstoreconnect.apple.com/v1/inAppPurchasePriceSchedules`
+
+Body:
+```
+{
+    "data": {
+        "relationships": {
+            "inAppPurchase": {
+                "data": {
+                    "id": YOUR_IN_APP_PURCHASE_ID,
+                    "type": "inAppPurchases"
+                }
+            },
+            "manualPrices": {
+                "data": [
+                    {
+                        "id": "${new-price-1}",
+                        "type": "inAppPurchasePrices"
+                    }
+                ]
+            }
+        },
+        "type": "inAppPurchasePriceSchedules"
+    }, 
+    "included": [{
+        "relationships":{
+            "inAppPurchaseV2": {
+                "data": {
+                    "id": YOUR_IN_APP_PURCHASE_ID,
+                    "type": "inAppPurchases"
+                } 
+            },
+            "inAppPurchasePricePoint": {
+                "data": {
+                    "id": Price_Point_ID_From_The_Previous_API_Call,
+                    "type": "inAppPurchasePricePoints"
+                }
+            }
+        },
+        "id": "${new-price-1}",
+        "type": "inAppPurchasePrices"
+    }]
+}
+```
+
+Reference: https://developer.apple.com/documentation/appstoreconnectapi/add_a_scheduled_price_change_to_an_in-app_purchase
 
 ### Other references
 * WWDC Video: https://developer.apple.com/videos/play/wwdc2020/10004/
