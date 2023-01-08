@@ -2,6 +2,9 @@
 
 In this project I explore the APIs that are useful to automate some of the tasks that I perform regularly on App Store Connect.
 
+### List Apps
+`GET https://api.appstoreconnect.apple.com/v1/apps?filter[appStoreVersions.appStoreState]=READY_FOR_SALE`
+
 ### Get App Information
 `curl -v -H 'Authorization: Bearer YOUR_TOKEN' "https://api.appstoreconnect.apple.com/v1/apps?filter[id]=YOUR_APP_ID"`
 
@@ -55,7 +58,9 @@ Reference: https://developer.apple.com/documentation/appstoreconnectapi/list_all
 
 `GET https://api.appstoreconnect.apple.com/v1/appStoreVersions/YOUR_APP_VERSION_ID_FROM_PREVIOUS_CALL/appStoreVersionLocalizations`
 
-
+### List All In-App Purchases For An App
+`https://api.appstoreconnect.apple.com/v1/apps/YOUR_APP_ID/inAppPurchasesV2`
+https://developer.apple.com/documentation/appstoreconnectapi/list_all_in-app_purchases_for_an_app
 
 ### Other references
 * WWDC Video: https://developer.apple.com/videos/play/wwdc2020/10004/
